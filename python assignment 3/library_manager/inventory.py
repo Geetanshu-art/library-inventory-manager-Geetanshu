@@ -1,0 +1,2 @@
+class LibraryInventory:
+    pass
